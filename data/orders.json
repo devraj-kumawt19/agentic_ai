@@ -1,0 +1,72 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer": "Asha",
+    "product_id": "P102",
+    "status": "Delivered",
+    "quantity": 1
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer": "Raj",
+    "product_id": "P101",
+    "status": "Shipped",
+    "quantity": 1
+  },
+  {
+    "order_id": "ORD-1003",
+    "customer": "Mina",
+    "product_id": "P104",
+    "status": "Processing",
+    "quantity": 2
+  },
+  {
+    "order_id": "ORD-1004",
+    "customer": "John",
+    "product_id": "P107",
+    "status": "Delivered",
+    "quantity": 1
+  },
+  {
+    "order_id": "ORD-1005",
+    "customer": "Sara",
+    "product_id": "P109",
+    "status": "Out for Delivery",
+    "quantity": 1
+  },
+  {
+    "order_id": "ORD-1006",
+    "customer": "Leo",
+    "product_id": "P110",
+    "status": "Cancelled",
+    "quantity": 1
+  },
+  {
+    "order_id": "ORD-1007",
+    "customer": "Nina",
+    "product_id": "P113",
+    "status": "Packed",
+    "quantity": 1
+  },
+  {
+    "order_id": "ORD-1008",
+    "customer": "Omar",
+    "product_id": "P115",
+    "status": "Delivered",
+    "quantity": 3
+  },
+  {
+    "order_id": "ORD-1009",
+    "customer": "Priya",
+    "product_id": "P116",
+    "status": "Shipped",
+    "quantity": 1
+  },
+  {
+    "order_id": "ORD-1010",
+    "customer": "Dev",
+    "product_id": "P120",
+    "status": "Delivered",
+    "quantity": 2
+  }
+]

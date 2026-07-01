@@ -1,0 +1,142 @@
+[
+  {
+    "product_id": "P101",
+    "name": "Running Shoes",
+    "price": 2499,
+    "category": "Shoes",
+    "description": "Comfortable running shoes for daily wear"
+  },
+  {
+    "product_id": "P102",
+    "name": "Wireless Headphones",
+    "price": 3999,
+    "category": "Electronics",
+    "description": "Noise-cancelling wireless headphones"
+  },
+  {
+    "product_id": "P103",
+    "name": "Laptop Stand",
+    "price": 1499,
+    "category": "Electronics",
+    "description": "Adjustable aluminum laptop stand"
+  },
+  {
+    "product_id": "P104",
+    "name": "Classic Cotton T-Shirt",
+    "price": 799,
+    "category": "Clothing",
+    "description": "Soft cotton t-shirt for everyday comfort"
+  },
+  {
+    "product_id": "P105",
+    "name": "Leather Wallet",
+    "price": 1299,
+    "category": "Accessories",
+    "description": "Premium leather wallet with card slots"
+  },
+  {
+    "product_id": "P106",
+    "name": "Notebook Set",
+    "price": 699,
+    "category": "Books",
+    "description": "Minimalist notebook set for work and study"
+  },
+  {
+    "product_id": "P107",
+    "name": "Smart Watch",
+    "price": 4999,
+    "category": "Electronics",
+    "description": "Fitness tracking smartwatch with GPS"
+  },
+  {
+    "product_id": "P108",
+    "name": "Formal Shirt",
+    "price": 1599,
+    "category": "Clothing",
+    "description": "Wrinkle-free formal shirt for office wear"
+  },
+  {
+    "product_id": "P109",
+    "name": "Travel Backpack",
+    "price": 2299,
+    "category": "Accessories",
+    "description": "Water-resistant backpack for travel"
+  },
+  {
+    "product_id": "P110",
+    "name": "Mystery Thriller",
+    "price": 499,
+    "category": "Books",
+    "description": "Gripping thriller novel with a twist ending"
+  },
+  {
+    "product_id": "P111",
+    "name": "Trail Running Shoes",
+    "price": 2999,
+    "category": "Shoes",
+    "description": "Durable shoes for mountain trails"
+  },
+  {
+    "product_id": "P112",
+    "name": "Bluetooth Speaker",
+    "price": 2499,
+    "category": "Electronics",
+    "description": "Portable speaker with rich bass"
+  },
+  {
+    "product_id": "P113",
+    "name": "Denim Jacket",
+    "price": 2799,
+    "category": "Clothing",
+    "description": "Classic denim jacket for casual wear"
+  },
+  {
+    "product_id": "P114",
+    "name": "Sunglasses",
+    "price": 1899,
+    "category": "Accessories",
+    "description": "UV-protective polarized sunglasses"
+  },
+  {
+    "product_id": "P115",
+    "name": "Science Fiction Novel",
+    "price": 799,
+    "category": "Books",
+    "description": "Award-winning science fiction story"
+  },
+  {
+    "product_id": "P116",
+    "name": "Gym Shoes",
+    "price": 1999,
+    "category": "Shoes",
+    "description": "Lightweight shoes for gym workouts"
+  },
+  {
+    "product_id": "P117",
+    "name": "USB-C Charger",
+    "price": 999,
+    "category": "Electronics",
+    "description": "Fast charging USB-C power adapter"
+  },
+  {
+    "product_id": "P118",
+    "name": "Winter Scarf",
+    "price": 899,
+    "category": "Accessories",
+    "description": "Soft knitted scarf for chilly weather"
+  },
+  {
+    "product_id": "P119",
+    "name": "Poetry Collection",
+    "price": 599,
+    "category": "Books",
+    "description": "Collection of contemporary poems"
+  },
+  {
+    "product_id": "P120",
+    "name": "Canvas Sneakers",
+    "price": 1799,
+    "category": "Shoes",
+    "description": "Casual canvas sneakers with comfort sole"
+  }
+]
